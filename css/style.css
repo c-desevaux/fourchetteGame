@@ -1,0 +1,19 @@
+
+input{
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    text-align: center;
+    
+}
+
+
+.main {
+
+    background-color: rgb(48, 48, 83);
+    color: rgb(225, 225, 225);
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgb(26, 20, 50);
+    padding-top: 30px;
+    height: 70vh;
+}
